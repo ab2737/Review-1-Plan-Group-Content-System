@@ -264,15 +264,36 @@ skipped.
 | Retrieval comparison | Passed |
 | Duplicate import handling | Passed |
 
-### Improvement and Retest
+## Peer Feedback, Improvements and Retest
 
-Pending an additional peer review to identify an improvement,
-implement the change, and verify the result.
+**Reviewer:** Kushal Patel (IS-373)
+
+### Initial Feedback
+The reviewer found the Python Guides clear and easy to use.
+However, he recommended improving the visual design and
+providing suggested search terms.
+
+### Improvements Implemented
+- Redesigned the website with a modern blue color scheme.
+- Improved typography, spacing, and result cards.
+- Added suggested search terms beneath the existing search bar.
+- Preserved the retrieval functionality and source citations.
+
+### Retest Results
+After reviewing the updated website, Kushal stated that
+the website looked great and seemed really good.
+
+All nine retrieval checks and five suggested searches
+also passed internal testing.
+
+### Design Decision
+We chose simple helper text instead of additional buttons
+or dropdown menus to keep the search interface uncluttered.
 
 ### Individual Contributions
 
-- **Angelo Bustamante:** [Describe personal contribution]
-- **Bryan Fontanez:** [Describe personal contribution]
+- **Angelo Bustamante:** Redesigned the website, improving its color scheme, layout, typography, and overall visual appearance based on peer feedback.
+- **Bryan Fontanez:** Improved search usability by adding suggested search terms and verified that retrieval, source citations, and import checks continued to work correctly.
 
 
 ### Conclusion

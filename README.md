@@ -228,6 +228,51 @@ Bryan independently checked Angelo's search improvements, additional study guide
 
 The results and peer-review changes are documented in the linked GitHub issues.
 
+## Review 4 - Improve
+
+### Live Demo and Repository
+
+- [Live Python Guides](https://angelobustamanteselfhost.com/python-guides/)
+- [Application Repository](https://github.com/ab2737/angelo-selfhost-cicd)
+- [Official Python 3.13 Documentation](https://docs.python.org/3.13/)
+
+### Peer Evaluation
+
+**Reviewer:** Kushal Patel, IS-373
+
+**Task:** Independently search for "tuple," examine the returned
+Python example, and verify the information using its linked
+official documentation.
+
+### Peer Evaluation Results
+
+The reviewer found the guide clear and easy to use. Searching
+"tuple" returned a relevant example with the expected output.
+The linked Python 3.13 documentation supported the information
+presented. He just suggested to make it look better and maybe 
+have listed what we can search.
+
+The reviewer also confirmed that the retrieval comparison
+passed all checks and that duplicate imports were correctly
+skipped.
+
+| Check | Result |
+|---|---|
+| Search relevance | Passed |
+| Expected Python output | Passed |
+| Source verification | Passed |
+| Retrieval comparison | Passed |
+| Duplicate import handling | Passed |
+
+### Improvement and Retest
+
+Pending an additional peer review to identify an improvement,
+implement the change, and verify the result.
+
+### Individual Contributions
+
+- **Angelo Bustamante:** [Describe personal contribution]
+- **Bryan Fontanez:** [Describe personal contribution]
 
 
 ### Conclusion

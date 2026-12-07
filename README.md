@@ -292,8 +292,26 @@ or dropdown menus to keep the search interface uncluttered.
 
 ### Individual Contributions
 
-- **Angelo Bustamante:** Redesigned the website, improving its color scheme, layout, typography, and overall visual appearance based on peer feedback.
-- **Bryan Fontanez:** Improved search usability by adding suggested search terms and verified that retrieval, source citations, and import checks continued to work correctly.
+- Angelo Bustamante: Redesigned the website's visual
+  appearance based on peer feedback, improving its colors,
+  layout, typography, and spacing.
+
+- Bryan Fontanez: Improved search usability by providing
+  suggested search terms and checked retrieval accuracy,
+  source citations, and import validation.
+  
+### System Limitations
+
+The system currently supports five approved Python guides.
+It uses keyword and phrase-based retrieval rather than AI-generated
+answers. Unsupported searches return an insufficient evidence
+message. The system does not use a persistent database.
+
+### Help Received
+
+ChatGPT assisted with website styling and improving the
+search interface. Our team reviewed the changes and checked
+that the existing functionality was preserved.
 
 
 ### Conclusion
